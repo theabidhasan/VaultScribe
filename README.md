@@ -45,7 +45,7 @@ A Tkinter desktop tool (Python 3.9+) for people who want structured, private, se
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/data-vault-converter.git
+git clone https://github.com/theabidhasan/vaultscribe.git
 cd data-vault-converter
 
 python -m venv .venv
